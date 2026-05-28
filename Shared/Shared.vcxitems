@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Label="Globals">
+    <MSBuildAllProjects Condition="'$(MSBuildVersion)' == '' Or '$(MSBuildVersion)' &lt; '16.0'">$(MSBuildAllProjects);$(MSBuildThisFileFullPath)</MSBuildAllProjects>
+    <HasSharedItems>true</HasSharedItems>
+    <ItemsProjectGuid>{d2c4d34f-ac4f-4dec-b478-ffb93e9c8846}</ItemsProjectGuid>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories);$(MSBuildThisFileDirectory)</AdditionalIncludeDirectories>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ProjectCapability Include="SourceItemsFromImports" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="$(MSBuildThisFileDirectory)AltPosBitset.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)AltPosHelper.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)AltPosIterator.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)Board.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)ButterflyHistory.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)Card.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)ConditionCheck.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)ConnectionsHelper.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)ContinuationHistory.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)CounterMoveHistory.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)DetCards.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)DetPSQT.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Evaluation.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)Exceptions.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)Field.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)fixed_hash.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)FugCards.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)FugPSQT.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)intrinsic.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)Move.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)MoveGen.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)MoveGenDet.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)MoveGenFug.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)MoveStorage.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)OmegaException.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Devel Clang|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Devel|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Devel|Win32'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug Intel|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug Intel|Win32'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release Clang|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release Clang|Win32'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Devel Intel|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Devel Intel|Win32'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug Clang|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug Clang|Win32'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release Intel|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release Intel|Win32'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Devel Clang|Win32'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Devel Clang|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Devel|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Devel|x64'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug Intel|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug Intel|x64'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release Clang|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release Clang|x64'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Devel Intel|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Devel Intel|x64'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug Clang|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug Clang|x64'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release Intel|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release Intel|x64'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Devel Clang|x64'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">pch.h</PrecompiledHeaderFile>
+      <IncludeInUnityFile Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</IncludeInUnityFile>
+      <IncludeInUnityFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</IncludeInUnityFile>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Position.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)Score.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)State.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)Statistic.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)SyncIostream.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)util.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)Value.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="$(MSBuildThisFileDirectory)AltPosBitset.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)AltPosHelper.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)AltPosIterator.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Board.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)ButterflyHistory.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Card.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)ConditionCheck.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)ConnectionsHelper.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)ContinuationHistory.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)CounterMoveHistory.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Defines.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Depth.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)DetCards.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)DetDefaultPos.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)DetPSQT.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Evaluation.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Exceptions.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Field.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)fixed_hash.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)FugCards.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)FugPSQT.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)intrinsic.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)LowPlyHistory.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Move.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)MoveGen.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)MoveGenDet.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)MoveGenFug.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)MoveStorage.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)OmegaException.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)pch.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Player.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Position.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Resources.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Score.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)State.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Statistic.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)SyncIostream.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)TimeTypes.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)TransparentHash.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)util.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Value.h" />
+  </ItemGroup>
+</Project>

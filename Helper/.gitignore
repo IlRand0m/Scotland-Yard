@@ -1,0 +1,16 @@
+/groups
+cards_text_d.bin
+cards_text_d.txt
+cards_text_f.bin
+cards_text_f.txt
+compressed.bin
+compressed.txt
+datastats.txt
+dists.bin
+dists.txt
+errorstats.txt
+evalstats.tsv
+evalstats_r.tsv
+netweights.tsv
+posstats.tsv
+quickdists.txt

@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Board">
+      <UniqueIdentifier>{0bd682e0-262d-4852-bc27-5b2fda5206e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Evaluation">
+      <UniqueIdentifier>{27e4ea35-9a41-4e41-a564-79f937d32ee9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Move">
+      <UniqueIdentifier>{be66d649-f707-46b5-acfb-a2dd1f70a08d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Position">
+      <UniqueIdentifier>{ecf23e57-dcef-49c0-9b93-c192bec15537}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource">
+      <UniqueIdentifier>{1e05535c-3dcf-47f6-81da-388861b62ade}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Misc">
+      <UniqueIdentifier>{74beeaa8-bb5c-4fd3-95ac-aa0b9144b337}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="History">
+      <UniqueIdentifier>{c8dc50c2-ff51-4ede-b59a-dde09a951f2b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="PCH">
+      <UniqueIdentifier>{190d3266-3de5-4f71-af57-a28773a5bb2c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SynchronizedOutput">
+      <UniqueIdentifier>{a346e7b9-c586-4b5d-9610-28e161e553a6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Board.cpp">
+      <Filter>Board</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)ConnectionsHelper.cpp">
+      <Filter>Board</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Field.cpp">
+      <Filter>Board</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)ConditionCheck.cpp">
+      <Filter>Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Card.cpp">
+      <Filter>Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Value.cpp">
+      <Filter>Evaluation</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Evaluation.cpp">
+      <Filter>Evaluation</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Move.cpp">
+      <Filter>Move</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)MoveGen.cpp">
+      <Filter>Move</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)MoveGenFug.cpp">
+      <Filter>Move</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)MoveGenDet.cpp">
+      <Filter>Move</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Position.cpp">
+      <Filter>Position</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)AltPosBitset.cpp">
+      <Filter>Position</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)util.cpp">
+      <Filter>Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Exceptions.cpp">
+      <Filter>Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)AltPosHelper.cpp">
+      <Filter>Position</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)AltPosIterator.cpp">
+      <Filter>Position</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)ButterflyHistory.cpp">
+      <Filter>History</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Statistic.cpp">
+      <Filter>History</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)ContinuationHistory.cpp">
+      <Filter>History</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)CounterMoveHistory.cpp">
+      <Filter>History</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)MoveStorage.cpp">
+      <Filter>Move</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)pch.cpp">
+      <Filter>PCH</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)intrinsic.cpp">
+      <Filter>Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)SyncIostream.cpp">
+      <Filter>SynchronizedOutput</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)FugCards.cpp">
+      <Filter>Evaluation</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)DetCards.cpp">
+      <Filter>Evaluation</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)DetPSQT.cpp">
+      <Filter>Evaluation</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)FugPSQT.cpp">
+      <Filter>Evaluation</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)OmegaException.cpp">
+      <Filter>Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)fixed_hash.cpp">
+      <Filter>Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)State.cpp">
+      <Filter>Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Score.cpp">
+      <Filter>Evaluation</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Board.h">
+      <Filter>Board</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)ConnectionsHelper.h">
+      <Filter>Board</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Field.h">
+      <Filter>Board</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Resources.h">
+      <Filter>Resource</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)ConditionCheck.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Defines.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Card.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Value.h">
+      <Filter>Evaluation</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Evaluation.h">
+      <Filter>Evaluation</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Move.h">
+      <Filter>Move</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)MoveGen.h">
+      <Filter>Move</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)MoveGenFug.h">
+      <Filter>Move</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)MoveGenDet.h">
+      <Filter>Move</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Position.h">
+      <Filter>Position</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)DetDefaultPos.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Player.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)State.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)AltPosBitset.h">
+      <Filter>Position</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)util.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Exceptions.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)TransparentHash.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)AltPosHelper.h">
+      <Filter>Position</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)AltPosIterator.h">
+      <Filter>Position</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)ButterflyHistory.h">
+      <Filter>History</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Statistic.h">
+      <Filter>History</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)ContinuationHistory.h">
+      <Filter>History</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)CounterMoveHistory.h">
+      <Filter>History</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)LowPlyHistory.h">
+      <Filter>History</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)MoveStorage.h">
+      <Filter>Move</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)pch.h">
+      <Filter>PCH</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)intrinsic.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)OmegaException.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)SyncIostream.h">
+      <Filter>SynchronizedOutput</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)FugCards.h">
+      <Filter>Evaluation</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)DetCards.h">
+      <Filter>Evaluation</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)DetPSQT.h">
+      <Filter>Evaluation</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)FugPSQT.h">
+      <Filter>Evaluation</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)fixed_hash.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Depth.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Score.h">
+      <Filter>Evaluation</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)TimeTypes.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

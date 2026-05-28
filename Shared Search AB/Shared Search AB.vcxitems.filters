@@ -1,0 +1,217 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Move">
+      <UniqueIdentifier>{b35a1476-1aba-4804-88c6-8c1ca41a0e17}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Position">
+      <UniqueIdentifier>{9315bb9b-f3ce-4e0d-b637-40931af82ae5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Search">
+      <UniqueIdentifier>{130f6f2c-c194-4fd1-8916-3f63568b2387}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TranspositionTable">
+      <UniqueIdentifier>{614fbba7-1e93-4bbc-9803-e5dce91078e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Threads">
+      <UniqueIdentifier>{eac23514-e930-4f7d-8ac6-c6046fff9b95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Misc">
+      <UniqueIdentifier>{61c87165-047f-43ca-81fc-038b1b5e7a9f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Options">
+      <UniqueIdentifier>{fcdcf7d6-55f3-4cf5-a01c-7f0eff77cdb3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Tracing">
+      <UniqueIdentifier>{13902fa1-a258-4031-bfa0-e6715d66fbc8}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="$(MSBuildThisFileDirectory)RootMove.cpp">
+      <Filter>Move</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)MovePick.cpp">
+      <Filter>Move</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)AltPosOrdered.cpp">
+      <Filter>Position</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)SearchStack.cpp">
+      <Filter>Search</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)SearchLimits.cpp">
+      <Filter>Search</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Bound.cpp">
+      <Filter>TranspositionTable</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)TableEntry.cpp">
+      <Filter>TranspositionTable</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)TableGroup.cpp">
+      <Filter>TranspositionTable</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)TableKey.cpp">
+      <Filter>TranspositionTable</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)TranspositionTable.cpp">
+      <Filter>TranspositionTable</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Thread.cpp">
+      <Filter>Threads</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)ThreadPool.cpp">
+      <Filter>Threads</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Search.cpp">
+      <Filter>Search</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)SearchImplementation.cpp">
+      <Filter>Search</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)main.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)CommandLine.cpp">
+      <Filter>Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Engine.cpp">
+      <Filter>Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)SYIEngine.cpp">
+      <Filter>Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)EngineInfo.cpp">
+      <Filter>Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)SearchManager.cpp">
+      <Filter>Search</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)NullSearchManager.cpp">
+      <Filter>Search</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)OptionsMap.cpp">
+      <Filter>Options</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)OptionName.cpp">
+      <Filter>Options</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Option.cpp">
+      <Filter>Options</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Worker.cpp">
+      <Filter>Search</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)TimeManagement.cpp">
+      <Filter>Search</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)TableWriter.cpp">
+      <Filter>TranspositionTable</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)Tracing.cpp">
+      <Filter>Tracing</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="$(MSBuildThisFileDirectory)RootMove.h">
+      <Filter>Move</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)MovePick.h">
+      <Filter>Move</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)AltPosOrdered.h">
+      <Filter>Position</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)PVArr.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)SearchStack.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)SearchLimits.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Bound.h">
+      <Filter>TranspositionTable</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)TableEntry.h">
+      <Filter>TranspositionTable</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)TableGroup.h">
+      <Filter>TranspositionTable</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)TableKey.h">
+      <Filter>TranspositionTable</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)TranspositionTable.h">
+      <Filter>TranspositionTable</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Thread.h">
+      <Filter>Threads</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)ThreadPool.h">
+      <Filter>Threads</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Search.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)CommandLine.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Engine.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)SYIEngine.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)EngineInfo.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)ISearchManager.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)SearchManager.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)NullSearchManager.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)OptionsMap.h">
+      <Filter>Options</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)OptionName.h">
+      <Filter>Options</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Option.h">
+      <Filter>Options</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)SharedState.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Worker.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Info.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)TimeManagement.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)NodeType.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)ProbeResult.h">
+      <Filter>TranspositionTable</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)TableData.h">
+      <Filter>TranspositionTable</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)TableWriter.h">
+      <Filter>TranspositionTable</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)pv_config.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Tracing.h">
+      <Filter>Tracing</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

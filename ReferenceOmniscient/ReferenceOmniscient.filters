@@ -1,0 +1,365 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Position">
+      <UniqueIdentifier>{dfe0b800-585f-4260-b8be-31198501bcf2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Hashtable">
+      <UniqueIdentifier>{1783cff2-c1d0-4cae-bb1e-945c29f56414}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Move">
+      <UniqueIdentifier>{f39f84ef-603f-46d3-8cb4-5fa875e98660}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Misc">
+      <UniqueIdentifier>{8e76ac7f-f5fa-4458-a921-e17689ca7ee1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Threads">
+      <UniqueIdentifier>{f31cbb07-3dbe-43f0-b4cc-9b541068aa0f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="InstrumentedAllocation">
+      <UniqueIdentifier>{878ae9ac-91e0-4b9f-81b7-a554a4851ad0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Search">
+      <UniqueIdentifier>{0e01f233-76cb-4c7d-b5b9-fad369f072d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Board">
+      <UniqueIdentifier>{a6e57775-acfb-417e-9c20-893c38961d40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Evaluation">
+      <UniqueIdentifier>{b0910bb0-72c3-4a8a-bd11-884823512a2c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="History">
+      <UniqueIdentifier>{f0a0f116-ffd7-4f11-a813-144d561f594e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="XXH">
+      <UniqueIdentifier>{29459250-3b78-46c4-ad8d-714d6c26140f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Resources.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CLI.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Options.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Position.cpp">
+      <Filter>Position</Filter>
+    </ClCompile>
+    <ClCompile Include="Hashtable.cpp">
+      <Filter>Hashtable</Filter>
+    </ClCompile>
+    <ClCompile Include="Move.cpp">
+      <Filter>Move</Filter>
+    </ClCompile>
+    <ClCompile Include="ThreadPool.cpp">
+      <Filter>Threads</Filter>
+    </ClCompile>
+    <ClCompile Include="Thread.cpp">
+      <Filter>Threads</Filter>
+    </ClCompile>
+    <ClCompile Include="MainThread.cpp">
+      <Filter>Threads</Filter>
+    </ClCompile>
+    <ClCompile Include="InstrumentedAllocator.cpp">
+      <Filter>InstrumentedAllocation</Filter>
+    </ClCompile>
+    <ClCompile Include="SyncOut.cpp">
+      <Filter>Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="util.cpp">
+      <Filter>Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="RootMove.cpp">
+      <Filter>Move</Filter>
+    </ClCompile>
+    <ClCompile Include="Search.cpp">
+      <Filter>Search</Filter>
+    </ClCompile>
+    <ClCompile Include="Card.cpp">
+      <Filter>Position</Filter>
+    </ClCompile>
+    <ClCompile Include="Exceptions.cpp">
+      <Filter>Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="AltPosBitset.cpp">
+      <Filter>Position</Filter>
+    </ClCompile>
+    <ClCompile Include="MoveGen.cpp">
+      <Filter>Move</Filter>
+    </ClCompile>
+    <ClCompile Include="rand.cpp">
+      <Filter>Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="Field.cpp">
+      <Filter>Board</Filter>
+    </ClCompile>
+    <ClCompile Include="ConnectionsHelper.cpp">
+      <Filter>Board</Filter>
+    </ClCompile>
+    <ClCompile Include="AltPosHelper.cpp">
+      <Filter>Position</Filter>
+    </ClCompile>
+    <ClCompile Include="AltPosIterator.cpp">
+      <Filter>Position</Filter>
+    </ClCompile>
+    <ClCompile Include="MoveGenFug.cpp">
+      <Filter>Move</Filter>
+    </ClCompile>
+    <ClCompile Include="MoveGenDet.cpp">
+      <Filter>Move</Filter>
+    </ClCompile>
+    <ClCompile Include="SearchLimits.cpp">
+      <Filter>Search</Filter>
+    </ClCompile>
+    <ClCompile Include="Evaluation.cpp">
+      <Filter>Evaluation</Filter>
+    </ClCompile>
+    <ClCompile Include="Value.cpp">
+      <Filter>Evaluation</Filter>
+    </ClCompile>
+    <ClCompile Include="Board.cpp">
+      <Filter>Board</Filter>
+    </ClCompile>
+    <ClCompile Include="HashGroup.cpp">
+      <Filter>Hashtable</Filter>
+    </ClCompile>
+    <ClCompile Include="HashEntry.cpp">
+      <Filter>Hashtable</Filter>
+    </ClCompile>
+    <ClCompile Include="HashKey.cpp">
+      <Filter>Hashtable</Filter>
+    </ClCompile>
+    <ClCompile Include="Bound.cpp">
+      <Filter>Search</Filter>
+    </ClCompile>
+    <ClCompile Include="SearchStack.cpp">
+      <Filter>Search</Filter>
+    </ClCompile>
+    <ClCompile Include="Statistic.cpp">
+      <Filter>History</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\xxHash\xxh_x86dispatch.c">
+      <Filter>XXH</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\xxHash\xxhash.c">
+      <Filter>XXH</Filter>
+    </ClCompile>
+    <ClCompile Include="SearchImplementation.cpp">
+      <Filter>Search</Filter>
+    </ClCompile>
+    <ClCompile Include="MovePick.cpp">
+      <Filter>Move</Filter>
+    </ClCompile>
+    <ClCompile Include="AltPosOrdered.cpp">
+      <Filter>Position</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resources.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CLI.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Options.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Position.h">
+      <Filter>Position</Filter>
+    </ClInclude>
+    <ClInclude Include="Hashtable.h">
+      <Filter>Hashtable</Filter>
+    </ClInclude>
+    <ClInclude Include="Move.h">
+      <Filter>Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Defines.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="ThreadPool.h">
+      <Filter>Threads</Filter>
+    </ClInclude>
+    <ClInclude Include="Thread.h">
+      <Filter>Threads</Filter>
+    </ClInclude>
+    <ClInclude Include="MainThread.h">
+      <Filter>Threads</Filter>
+    </ClInclude>
+    <ClInclude Include="TransparentHash.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="InstrumentedAllocator.h">
+      <Filter>InstrumentedAllocation</Filter>
+    </ClInclude>
+    <ClInclude Include="SyncOut.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="util.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="RootMove.h">
+      <Filter>Move</Filter>
+    </ClInclude>
+    <ClInclude Include="Search.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.h">
+      <Filter>Position</Filter>
+    </ClInclude>
+    <ClInclude Include="Card.h">
+      <Filter>Position</Filter>
+    </ClInclude>
+    <ClInclude Include="Exceptions.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="AltPosBitset.h">
+      <Filter>Position</Filter>
+    </ClInclude>
+    <ClInclude Include="DetDefaultPos.h">
+      <Filter>Position</Filter>
+    </ClInclude>
+    <ClInclude Include="MoveGen.h">
+      <Filter>Move</Filter>
+    </ClInclude>
+    <ClInclude Include="rand.h">
+      <Filter>Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="Field.h">
+      <Filter>Board</Filter>
+    </ClInclude>
+    <ClInclude Include="ConnectionsHelper.h">
+      <Filter>Board</Filter>
+    </ClInclude>
+    <ClInclude Include="State.h">
+      <Filter>Position</Filter>
+    </ClInclude>
+    <ClInclude Include="AltPosHelper.h">
+      <Filter>Position</Filter>
+    </ClInclude>
+    <ClInclude Include="AltPosIterator.h">
+      <Filter>Position</Filter>
+    </ClInclude>
+    <ClInclude Include="MoveGenFug.h">
+      <Filter>Move</Filter>
+    </ClInclude>
+    <ClInclude Include="MoveGenDet.h">
+      <Filter>Move</Filter>
+    </ClInclude>
+    <ClInclude Include="SearchLimits.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="Evaluation.h">
+      <Filter>Evaluation</Filter>
+    </ClInclude>
+    <ClInclude Include="Value.h">
+      <Filter>Evaluation</Filter>
+    </ClInclude>
+    <ClInclude Include="Board.h">
+      <Filter>Board</Filter>
+    </ClInclude>
+    <ClInclude Include="HashGroup.h">
+      <Filter>Hashtable</Filter>
+    </ClInclude>
+    <ClInclude Include="HashEntry.h">
+      <Filter>Hashtable</Filter>
+    </ClInclude>
+    <ClInclude Include="HashKey.h">
+      <Filter>Hashtable</Filter>
+    </ClInclude>
+    <ClInclude Include="Bound.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="PVArr.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="SearchStack.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="KillerArr.h">
+      <Filter>Search</Filter>
+    </ClInclude>
+    <ClInclude Include="LowPlyHistory.h">
+      <Filter>History</Filter>
+    </ClInclude>
+    <ClInclude Include="History.h">
+      <Filter>History</Filter>
+    </ClInclude>
+    <ClInclude Include="Statistic.h">
+      <Filter>History</Filter>
+    </ClInclude>
+    <ClInclude Include="CounterMoveHistory.h">
+      <Filter>History</Filter>
+    </ClInclude>
+    <ClInclude Include="ButterflyHistory.h">
+      <Filter>History</Filter>
+    </ClInclude>
+    <ClInclude Include="ContinuationHistory.h">
+      <Filter>History</Filter>
+    </ClInclude>
+    <ClInclude Include="MovePick.h">
+      <Filter>Move</Filter>
+    </ClInclude>
+    <ClInclude Include="AltPosOrdered.h">
+      <Filter>Position</Filter>
+    </ClInclude>
+    <ClInclude Include="InstrumentedAllocatorDeclaration.h">
+      <Filter>InstrumentedAllocation</Filter>
+    </ClInclude>
+    <ClInclude Include="String.h">
+      <Filter>InstrumentedAllocation</Filter>
+    </ClInclude>
+    <ClInclude Include="StringStream.h">
+      <Filter>InstrumentedAllocation</Filter>
+    </ClInclude>
+    <ClInclude Include="Set.h">
+      <Filter>InstrumentedAllocation</Filter>
+    </ClInclude>
+    <ClInclude Include="Vector.h">
+      <Filter>InstrumentedAllocation</Filter>
+    </ClInclude>
+    <ClInclude Include="Map.h">
+      <Filter>InstrumentedAllocation</Filter>
+    </ClInclude>
+    <ClInclude Include="UnorderedMap.h">
+      <Filter>InstrumentedAllocation</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Engine.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\Helper\dists.bin">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\Helper\cards_text_f.bin">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\Helper\cards_text_d.bin">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="cpp.hint" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Label="Globals">
+    <MSBuildAllProjects Condition="'$(MSBuildVersion)' == '' Or '$(MSBuildVersion)' &lt; '16.0'">$(MSBuildAllProjects);$(MSBuildThisFileFullPath)</MSBuildAllProjects>
+    <HasSharedItems>true</HasSharedItems>
+    <ItemsProjectGuid>{802a6c5f-97f8-4912-b1ea-e190e1a8bae0}</ItemsProjectGuid>
+    <ItemsProjectName>Shared Search AB BNS</ItemsProjectName>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories);$(MSBuildThisFileDirectory)</AdditionalIncludeDirectories>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ProjectCapability Include="SourceItemsFromImports" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="$(MSBuildThisFileDirectory)AltPosOrdered.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Bound.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)CommandLine.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Engine.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)EngineInfo.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Info.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)ISearchManager.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)MovePick.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)NodeType.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)NullSearchManager.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Option.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)OptionName.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)OptionsMap.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)ProbeResult.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)PVArr.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)pv_config.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)RootMove.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Search.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)SearchLimits.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)SearchManager.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)SearchStack.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)SharedState.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)SYIEngine.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)TableData.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)TableEntry.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)TableGroup.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)TableKey.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)TableWriter.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Thread.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)ThreadPool.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)TimeManagement.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Tracing.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)TranspositionTable.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Worker.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="$(MSBuildThisFileDirectory)AltPosOrdered.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)Bound.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)CommandLine.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)Engine.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)EngineInfo.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)main.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)MovePick.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)NullSearchManager.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)Option.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)OptionName.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)OptionsMap.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)RootMove.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)Search.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)SearchImplementation.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)SearchLimits.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)SearchManager.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)SearchStack.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)SYIEngine.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)TableEntry.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)TableGroup.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)TableKey.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)TableWriter.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)Thread.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)ThreadPool.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)TimeManagement.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)Tracing.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)TranspositionTable.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)Worker.cpp" />
+  </ItemGroup>
+</Project>
