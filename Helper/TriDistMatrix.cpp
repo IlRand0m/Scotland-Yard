@@ -1,8 +1,8 @@
 #include "pch.h"
 #include "TriDistMatrix.h"
 
-#include <sstream>
 #include <iomanip>
+#include <sstream>
 
 TriDistMatrix::TriDistMatrix(std::size_t dim) : m_mat(((dim - 1)* dim) / 2), m_dim{ dim } {}
 
